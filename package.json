@@ -1,6 +1,6 @@
 {
   "name": "@atlex/mail",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Mailables and mail transports for Atlex",
   "type": "module",
   "license": "MIT",
@@ -77,8 +77,8 @@
     }
   },
   "peerDependencies": {
-    "@atlex/core": "workspace:>=0.2.2",
-    "@atlex/queue": "workspace:>=0.2.2"
+    "@atlex/core": "workspace:>=0.2.3",
+    "@atlex/queue": "workspace:>=0.2.3"
   },
   "dependencies": {
     "@atlex/core": "workspace:*",
